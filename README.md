@@ -2,7 +2,7 @@
 
 Play your own PlayStation games on Android, privately.
 
-- Built on the PCSX ReARMed engine, with save states, rewind and fast-forward
+- Built on the PCSX ReARMed engine, with save states and rewind
 - Both memory cards, with checked backups and restore
 - Touch controls you can drag and resize, plus Bluetooth controllers and turbo
 - Sharp, smooth, CRT and enhanced picture modes, per-game settings and cheats
