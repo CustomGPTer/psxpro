@@ -12,12 +12,27 @@
 
 PSX Pro plays the PlayStation game files you own with the PCSX ReARMed engine: a library named from an offline catalogue, two memory cards with backups, save states with pictures, rewind, Controller Studio, Bluetooth controllers, picture modes and an app lock. No internet permission.
 
-- Built on the PCSX ReARMed engine, with save states and rewind
-- Both memory cards, with checked backups and restore
-- Touch controls you can drag and resize, plus Bluetooth controllers and turbo
-- Sharp, smooth, CRT and enhanced picture modes, per-game settings and cheats
-- Offline game catalogue, cover art, screenshots and an optional app lock
-- No internet permission, no adverts, no tracking. No games or BIOS included
+### Library
+
+- **Smart import:** Reads each disc's own ID, so games are named and grouped correctly. Duplicates are spotted before they're copied.
+- **Cover art:** Match artwork from a folder of your own, or set it by hand.
+- **Grid or list:** Search, sort, favourites and play time.
+- **Multi-disc games:** Switch discs from the pause menu.
+
+### Saves
+
+- **Two memory cards:** Shared or per-game cards, with checked imports and automatic backup copies you can restore.
+- **Save states:** Snapshots with pictures, checked before they load, and an automatic resume point.
+- **Rewind:** Step back a few seconds when it goes wrong.
+- **Backups:** Back up everything, or just your saves, to a file you choose. Backups can be password-protected.
+
+### Controls and picture
+
+- **Controller Studio:** Drag and resize every button, with named portrait and landscape layouts and 14 finishes.
+- **Controllers:** Bluetooth and USB gamepads, a mapping wizard, analogue sticks, turbo and vibration.
+- **Picture modes:** Sharp, smooth, original, CRT and an enhanced 2× mode, with integer scaling and widescreen stretch.
+- **Per-game settings:** Picture, controls and cheats saved for each game.
+- **App lock:** Optional PIN or fingerprint lock, with a privacy screen in recent apps.
 
 > **Please read before you download:** Playing copies of games you have no right to copy can break copyright law. [What the law says](https://torusapps.com/law/#psxpro).
 
