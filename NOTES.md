@@ -1,5 +1,6 @@
-## PSX Pro 1.0.2
+PSXPro 1.0.3: fixes for saves and controls.
 
-The first release on torusapps.com. Play the PlayStation games you own, with save states, memory cards, rewind, custom touch controls, controllers, picture modes and per-game settings. No internet permission, no adverts, no tracking. No games or BIOS are included.
+- An automatic snapshot the emulator refuses is now reported as a failure, instead of being missed while an older snapshot stays in place.
+- Save & quit saves first and only closes once the snapshot is written. If it fails you can retry, quit without saving or keep playing.
 
-Download PSXPro.apk below, or from https://torusapps.com/psxpro/
+Installs over the earlier version and keeps your games, saves and settings.
